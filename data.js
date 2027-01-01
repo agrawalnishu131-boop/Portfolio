@@ -205,6 +205,13 @@ window.PORTFOLIO_DATA = {
   ],
   projects: [
     {
+      title: "YouTube Study Helper (AI Lecture Summarizer)",
+      category: "Web",
+      summary:
+        "Full-stack YouTube lecture summarizer with a FastAPI/Python backend (Gemini API, yt-dlp, youtube-transcript-api), React 19 + Vite + Tailwind CSS frontend with Markdown/KaTeX notes, and a Manifest V3 Chrome extension for 1-click study notes.",
+      tags: ["FastAPI", "Python", "React", "Vite", "Tailwind CSS", "Chrome Extension", "Gemini API"]
+    },
+    {
       title: "Emergency Response & Routing System",
       category: "Web",
       summary:
