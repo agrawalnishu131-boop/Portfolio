@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nishu Agrawal | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Nishu Agrawal, second-year student at PSIT College."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === "dark") {
+            document.documentElement.classList.add("dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css?v=6" />
+  </head>
+  <body class="antialiased">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Top-left animated sky/sun to night/moon toggle -->
+    <div class="toggle-layer">
+      <button
+        type="button"
+        class="sky-toggle"
+        id="themeToggle"
+        aria-label="Switch to dark mode"
+        aria-pressed="false"
+      >
+        <span class="sky-orb" aria-hidden="true"></span>
+        <span class="sky-clouds" aria-hidden="true">
+          <span class="cloud cloud-a"></span>
+          <span class="cloud cloud-b"></span>
+          <span class="cloud cloud-c"></span>
+        </span>
+        <span class="sky-stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="star star-1">
+            <path
+              fill="white"
+              stroke="white"
+              stroke-width="1"
+              d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+            />
+          </svg>
+          <svg viewBox="0 0 24 24" class="star star-2">
+            <path
+              fill="white"
+              stroke="white"
+              stroke-width="1"
+              d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+            />
+          </svg>
+          <svg viewBox="0 0 24 24" class="star star-3">
+            <path
+              fill="white"
+              stroke="white"
+              stroke-width="1"
+              d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+            />
+          </svg>
+        </span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button
+      type="button"
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="mobileMenu"
+    >
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <line x1="4" y1="7" x2="20" y2="7"></line>
+        <line x1="4" y1="12" x2="20" y2="12"></line>
+        <line x1="4" y1="17" x2="20" y2="17"></line>
+      </svg>
+    </button>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#About">About</a>
+        <a href="#Projects">Projects</a>
+        <a href="#Coding-Profiles">Coding Profiles</a>
+        <a href="#Education">Education</a>
+        <a href="#Achievements">Achievements</a>
+        <a href="#Contact">Contact</a>
+      </nav>
+    </div>
+
+    <!-- Exact grouped right-edge vertical ruler navigation -->
+    <aside class="ruler-sidebar" aria-label="Section navigation">
+      <div class="ruler-group" data-target="About">
+        <a href="#About" class="ruler-major">
+          <span class="ruler-label">About</span>
+          <span class="ruler-tick-major"></span>
+        </a>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+      </div>
+      <div class="ruler-group" data-target="Projects">
+        <a href="#Projects" class="ruler-major">
+          <span class="ruler-label">Projects</span>
+          <span class="ruler-tick-major"></span>
+        </a>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+      </div>
+      <div class="ruler-group" data-target="Coding-Profiles">
+        <a href="#Coding-Profiles" class="ruler-major">
+          <span class="ruler-label">Coding Profiles</span>
+          <span class="ruler-tick-major"></span>
+        </a>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+      </div>
+      <div class="ruler-group" data-target="Education">
+        <a href="#Education" class="ruler-major">
+          <span class="ruler-label">Education</span>
+          <span class="ruler-tick-major"></span>
+        </a>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+      </div>
+      <div class="ruler-group" data-target="Achievements">
+        <a href="#Achievements" class="ruler-major">
+          <span class="ruler-label">Achievements</span>
+          <span class="ruler-tick-major"></span>
+        </a>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+      </div>
+      <div class="ruler-group" data-target="Contact">
+        <a href="#Contact" class="ruler-major">
+          <span class="ruler-label">Contact</span>
+          <span class="ruler-tick-major"></span>
+        </a>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+        <span class="ruler-tick-minor"></span>
+      </div>
+    </aside>
+
+    <main id="main" class="page-shell">
+      <!-- Hero -->
+      <section class="hero-section" id="basic-info">
+        <div class="hero-grid-mask" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="hero-top-row">
+            <img
+              src="profile.png"
+              alt="Nishu Agrawal"
+              width="200"
+              height="200"
+              fetchpriority="high"
+              class="hero-avatar"
+            />
+          </div>
+          <h1 class="hero-heading">Hi, I'm Nishu.</h1>
+          <p class="hero-sub">B.Tech CSE Student at PSIT Kanpur</p>
+          <p class="hero-paragraph">
+            I'm a second-year Computer Science student at
+            <span class="cover-pill">
+              <span class="cover-text">PSIT Kanpur</span>
+              <span class="dot dot-tr"></span>
+              <span class="dot dot-br"></span>
+              <span class="dot dot-tl"></span>
+              <span class="dot dot-bl"></span>
+            </span>, focused on
+            <span class="cover-pill">
+              <span class="cover-text">programming</span>
+              <span class="dot dot-tr"></span>
+              <span class="dot dot-br"></span>
+              <span class="dot dot-tl"></span>
+              <span class="dot dot-bl"></span>
+            </span>,
+            <span class="cover-pill">
+              <span class="cover-text">software development</span>
+              <span class="dot dot-tr"></span>
+              <span class="dot dot-br"></span>
+              <span class="dot dot-tl"></span>
+              <span class="dot dot-bl"></span>
+            </span>, and
+            <span class="cover-pill">
+              <span class="cover-text">web development</span>
+              <span class="dot dot-tr"></span>
+              <span class="dot dot-br"></span>
+              <span class="dot dot-tl"></span>
+              <span class="dot dot-bl"></span>
+            </span>.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="#Contact"
+              class="glow-pill-btn"
+              id="heroContactBtn"
+            >
+              <span class="glow-pill-inner">Contact Me</span>
+            </a>
+            <button
+              type="button"
+              class="secondary-pill-btn"
+              data-copy-email
+            >
+              Copy Email
+            </button>
+          </div>
+          <p
+            class="copy-feedback"
+            id="copyFeedback"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </div>
+      </section>
+
+      <div class="divider-line" role="none"></div>
+
+      <!-- About & Skills -->
+      <section class="section-wrap" id="About">
+        <div class="section-inner">
+          <div class="heading-row">
+            <h2 class="section-h">About</h2>
+            <span class="section-dot" aria-hidden="true">.</span>
+          </div>
+
+          <div class="about-flex">
+            <div class="about-col-left">
+              <div class="prose-block" id="aboutText"></div>
+
+              <div class="links-bar">
+                <span>My Links</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+                <div class="links-icons">
+                  <a
+                    id="aboutEmailIcon"
+                    href="mailto:agrawalnishu131@gmail.com"
+                    class="social-icon"
+                    aria-label="Email agrawalnishu131@gmail.com"
+                    title="agrawalnishu131@gmail.com"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </a>
+                  <span id="socialList" class="extra-socials"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-col-right">
+              <h3 class="skills-title">Skills</h3>
+              <div class="skills-grid" id="skillList"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider-line" role="none"></div>
+
+      <!-- Projects -->
+      <section class="section-wrap projects-ambient" id="Projects">
+        <div class="ambient-orb orb-top-right" aria-hidden="true"></div>
+        <div class="ambient-orb orb-bottom-left" aria-hidden="true"></div>
+
+        <div class="section-inner relative-z">
+          <div class="projects-header">
+            <div class="heading-row justify-center">
+              <h2 class="section-h projects-gradient-h">Projects</h2>
+              <span class="section-dot projects-dot" aria-hidden="true">.</span>
+            </div>
+            <p class="projects-lead">
+              Projects and experiments will show up here as I build them.
+            </p>
+          </div>
+
+          <div class="projects-toolbar">
+            <div class="search-box">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="search-icon"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <label for="projectSearch" class="sr-only">Search projects</label>
+              <input
+                type="search"
+                id="projectSearch"
+                class="search-input"
+                placeholder="Search projects..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div
+              class="filter-row"
+              role="group"
+              aria-label="Filter projects by category"
+            >
+              <button
+                type="button"
+                class="filter-chip is-active"
+                data-filter="All"
+                aria-pressed="true"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-chip"
+                data-filter="Web"
+                aria-pressed="false"
+              >
+                Web
+              </button>
+              <button
+                type="button"
+                class="filter-chip"
+                data-filter="College"
+                aria-pressed="false"
+              >
+                College
+              </button>
+              <button
+                type="button"
+                class="filter-chip"
+                data-filter="Experiments"
+                aria-pressed="false"
+              >
+                Experiments
+              </button>
+            </div>
+          </div>
+
+          <div id="projectsContainer" class="projects-cards" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <div class="divider-line" role="none"></div>
+
+      <!-- Coding Profiles -->
+      <section class="section-wrap" id="Coding-Profiles">
+        <div class="cp-bg-shapes" aria-hidden="true">
+          <span class="cp-shape cp-shape-circle-1"></span>
+          <span class="cp-shape cp-shape-circle-2"></span>
+          <span class="cp-shape cp-shape-square"></span>
+        </div>
+        <div class="section-inner">
+          <div class="heading-row">
+            <h2 class="section-h">Coding Profiles</h2>
+            <span class="section-dot" aria-hidden="true">.</span>
+          </div>
+          <div id="codingProfilesGrid" class="cp-grid"></div>
+        </div>
+      </section>
+
+      <div class="divider-line" role="none"></div>
+
+      <!-- Education -->
+      <section class="section-wrap" id="Education">
+        <div class="section-inner">
+          <div class="heading-row justify-end">
+            <h2 class="section-h">Education</h2>
+            <span class="section-dot" aria-hidden="true">.</span>
+          </div>
+
+          <div id="educationList" class="edu-stack"></div>
+        </div>
+      </section>
+
+      <div class="divider-line" role="none"></div>
+
+      <!-- Achievements & Certificates -->
+      <section class="section-wrap" id="Achievements">
+        <div class="section-inner">
+          <div class="heading-row">
+            <h2 class="section-h">Achievements</h2>
+            <span class="section-dot" aria-hidden="true">.</span>
+          </div>
+
+          <div id="achievementsList" class="achievements-groups"></div>
+        </div>
+      </section>
+
+      <div class="divider-line" role="none"></div>
+
+      <!-- Contact -->
+      <section class="section-wrap" id="Contact">
+        <div class="section-inner">
+          <div class="heading-row">
+            <h2 class="section-h">Contact</h2>
+            <span class="section-dot" aria-hidden="true">.</span>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-left">
+              <p class="contact-lead">
+                Want to connect or collaborate? Email me directly or send a note
+                using the form.
+              </p>
+              <div class="contact-email-card">
+                <a
+                  id="contactEmailLink"
+                  href="mailto:agrawalnishu131@gmail.com"
+                  class="contact-email-link"
+                >
+                  agrawalnishu131@gmail.com
+                </a>
+                <button
+                  type="button"
+                  class="secondary-pill-btn btn-sm"
+                  data-copy-email
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <form class="contact-form-card" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="senderName">Your name</label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Your email</label>
+                <input
+                  type="email"
+                  id="senderEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="senderMessage">Message</label>
+                <textarea
+                  id="senderMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="glow-pill-btn form-submit-btn">
+                <span class="glow-pill-inner">Send Email</span>
+              </button>
+              <p
+                class="form-status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="section-inner footer-row">
+          <p id="footerCopy">© 2027 Nishu Agrawal · PSIT College</p>
+          <a href="#basic-info" class="footer-link">Back to top</a>
+        </div>
+      </footer>
+    </main>
+
+    <script src="data.js?v=9" defer></script>
+    <script src="script.js?v=5" defer></script>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+/**
+ * Nishu Agrawal — Portfolio Data
+ * Edit this file to add your bio, skills, projects, links, and more.
+ * No HTML editing needed.
+ */
+window.PORTFOLIO_DATA = {
+  name: "Nishu Agrawal",
+  initials: "NA",
+  photo: "profile.png",
+  college: "Pranveer Singh Institute of Technology (PSIT), Kanpur",
+  collegeShort: "PSIT Kanpur",
+  location: "Kanpur, Uttar Pradesh, India",
+  year: "Second Year",
+  email: "agrawalnishu131@gmail.com",
+  heroIntro:
+    "Second-year B.Tech CSE student at PSIT Kanpur with a keen interest in programming, software development, and problem-solving.",
+  aboutParagraphs: [
+    "Hi! I'm a second-year Computer Science and Engineering student at PSIT Kanpur with a keen interest in programming, software development, and problem-solving.",
+    "I'm currently building my technical foundation in C, C++, Java, Python, HTML, CSS, JavaScript, and Node.js. I enjoy learning new technologies, improving my coding skills, and exploring how technology can be used to solve real-world problems.",
+    "I'm particularly interested in software development and creating practical projects that turn ideas into useful solutions. I'm always eager to learn, collaborate with others, and gain hands-on experience that helps me grow both technically and professionally.",
+    "I'm looking forward to connecting with fellow students, developers, and professionals, learning from their experiences, and exploring opportunities to grow in the tech industry."
+  ],
+  education: [
+    {
+      institution: "Pranveer Singh Institute of Technology (PSIT), Kanpur",
+      subtitle: "B.Tech in Computer Science and Engineering",
+      period: "2025 - 2029",
+      note: "Semester 1 SGPA: 8.86/10 · Semester 2 SGPA: 8.77/10 · Interests: Programming, Software Development, Web Development, and Problem Solving."
+    }
+  ],
+  achievements: [
+    {
+      category: "Hackathons",
+      title: "Adobe University Hackathon",
+      issuer: "Adobe (via Unstop)",
+      badge: "Participant",
+      date: "August 9, 2026",
+      description:
+        "Certificate of Participation for the Adobe University Hackathon, completing Round 1 Online Assessment (MCQ + Coding).",
+      highlight: true,
+      verifyUrl: ""
+    },
+    {
+      category: "Certifications",
+      title: "Programming Fundamentals using Python - Part 1",
+      issuer: "Infosys Springboard",
+      badge: "Completed",
+      date: "November 20, 2026",
+      description:
+        "Course completion certificate awarded by Infosys Limited through Infosys Springboard.",
+      highlight: false,
+      verifyUrl: "https://verify.onwingspan.com"
+    },
+    {
+      category: "Certifications",
+      title: "Java Concepts",
+      issuer: "Infosys Springboard",
+      badge: "Completed",
+      date: "September 28, 2026",
+      description:
+        "Course completion certificate awarded by Infosys Limited through Infosys Springboard (issued September 30, 2026).",
+      highlight: false,
+      verifyUrl: "https://verify.onwingspan.com"
+    }
+  ],
+  // Coding profiles ordered: HackerRank, LeetCode, Codeforces, GitHub
+  codingProfiles: [
+    {
+      platform: "HackerRank",
+      handle: "cs2o_2514086",
+      subtitle: "Problem Solving · 3 Stars (★★★)",
+      url: "https://www.hackerrank.com/profile/cs2o_2514086",
+      color: "#16a34a",
+      progressLabel: "Problem Solving Badge",
+      progressValue: "3 / 5 ★",
+      progressPercent: 60,
+      progressHint: "Verified from profile screenshot",
+      stats: [
+        { label: "Badge", value: "Problem Solving" },
+        { label: "Stars", value: "★★★ (3 Star)" }
+      ]
+    },
+    {
+      platform: "LeetCode",
+      handle: "nishu1824",
+      subtitle: "C++ · 24 active days",
+      url: "https://leetcode.com/u/nishu1824/",
+      color: "#ef4444",
+      progressLabel: "Problems Solved",
+      progressValue: "34",
+      progressPercent: 34,
+      progressHint: "Easy 26 · Med 8 · Hard 0",
+      stats: [
+        { label: "Easy", value: "26" },
+        { label: "Medium", value: "8" },
+        { label: "Hard", value: "0" },
+        { label: "Submissions (1y)", value: "67" }
+      ]
+    },
+    {
+      platform: "Codeforces",
+      handle: "nishu1824",
+      subtitle: "Unrated · 4-day max streak",
+      url: "https://codeforces.com/profile/nishu1824",
+      color: "#3b82f6",
+      progressLabel: "Problems Solved",
+      progressValue: "18",
+      progressPercent: 18,
+      progressHint: "All time: 18 · Last year: 18",
+      stats: [
+        { label: "Status", value: "Unrated" },
+        { label: "Solved (All time)", value: "18" },
+        { label: "Max Streak", value: "4 days" },
+        { label: "Contribution", value: "0" }
+      ]
+    },
+    {
+      platform: "GitHub",
+      handle: "agrawalnishu131-boop",
+      subtitle: "Developer Profile",
+      url: "https://github.com/agrawalnishu131-boop",
+      color: "#6b7280",
+      progressLabel: "Contributions (last year)",
+      progressValue: "1",
+      progressPercent: 10,
+      progressHint: "0 public repositories yet",
+      stats: [
+        { label: "Public Repos", value: "0" },
+        { label: "Stars", value: "2" },
+        { label: "Followers", value: "0" },
+        { label: "Following", value: "1" }
+      ]
+    }
+  ],
+  socials: [
+    {
+      label: "GitHub",
+      url: "https://github.com/agrawalnishu131-boop"
+    },
+    {
+      label: "LinkedIn",
+      url: "https://www.linkedin.com/in/nishu-agrawal-899783439/"
+    }
+  ],
+  skills: ["Java", "Python", "C++", "C", "HTML", "CSS", "JavaScript", "Node.js"],
+  projects: []
+};
