@@ -26,9 +26,43 @@ window.PORTFOLIO_DATA = {
       subtitle: "B.Tech in Computer Science and Engineering",
       period: "2025 - 2029",
       note: "Semester 1 SGPA: 8.86/10 · Semester 2 SGPA: 8.77/10 · Interests: Programming, Software Development, Web Development, and Problem Solving."
+    },
+    {
+      institution: "Class XII (UP Board)",
+      subtitle: "Senior Secondary",
+      period: "80.2%",
+      note: ""
+    },
+    {
+      institution: "Class X (CBSE)",
+      subtitle: "Secondary",
+      period: "92%",
+      note: ""
     }
   ],
   achievements: [
+    {
+      category: "Academics",
+      title: "JEE Main",
+      issuer: "National Testing Agency",
+      badge: "90th Percentile",
+      date: "",
+      description:
+        "Scored 90th percentile in JEE Main, placing in the top 10% nationwide.",
+      highlight: true,
+      verifyUrl: ""
+    },
+    {
+      category: "Hackathons",
+      title: "Smart India Hackathon (SIH) Internal Round",
+      issuer: "Problem Statement ID: 1516",
+      badge: "Participant",
+      date: "",
+      description:
+        "Presented JanMitra AI, an AI-driven civic problem reporting and categorization platform, at the SIH Internal Hackathon.",
+      highlight: true,
+      verifyUrl: ""
+    },
     {
       category: "Hackathons",
       title: "Adobe University Hackathon",
@@ -37,6 +71,17 @@ window.PORTFOLIO_DATA = {
       date: "August 9, 2026",
       description:
         "Certificate of Participation for the Adobe University Hackathon, completing Round 1 Online Assessment (MCQ + Coding).",
+      highlight: true,
+      verifyUrl: ""
+    },
+    {
+      category: "Certifications",
+      title: "Gemini Certified Student (University)",
+      issuer: "Google for Education",
+      badge: "Valid to 2030",
+      date: "January 1, 2027",
+      description:
+        "Awarded for demonstrating the knowledge, skills, and basic competencies needed to use Google AI. Valid through January 1, 2030.",
       highlight: true,
       verifyUrl: ""
     },
@@ -63,7 +108,6 @@ window.PORTFOLIO_DATA = {
       verifyUrl: "https://verify.onwingspan.com"
     }
   ],
-  // Coding profiles ordered: HackerRank, LeetCode, Codeforces, GitHub
   codingProfiles: [
     {
       platform: "HackerRank",
@@ -123,7 +167,7 @@ window.PORTFOLIO_DATA = {
       progressLabel: "Contributions (last year)",
       progressValue: "1",
       progressPercent: 10,
-      progressHint: "1 public repository",
+      progressHint: "1 public repository (Portfolio)",
       stats: [
         { label: "Public Repos", value: "1" },
         { label: "Stars", value: "2" },
@@ -142,14 +186,55 @@ window.PORTFOLIO_DATA = {
       url: "https://www.linkedin.com/in/nishu-agrawal-899783439/"
     }
   ],
-  skills: ["Java", "Python", "C++", "C", "HTML", "CSS", "JavaScript", "Node.js"],
+  skills: [
+    "Java",
+    "Python",
+    "C++",
+    "C",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "Socket.IO",
+    "MongoDB",
+    "Leaflet",
+    "OpenStreetMap"
+  ],
   projects: [
+    {
+      title: "Emergency Response & Routing System",
+      category: "Web",
+      summary:
+        "Real-time ambulance dispatch platform featuring GPS tracking, OpenStreetMap/OSRM road routing, dynamic rerouting, Green Wave traffic preemption via Socket.IO, and proximity-based hospital recommendations.",
+      tags: [
+        "React.js",
+        "Vite",
+        "Node.js",
+        "Express.js",
+        "Socket.IO",
+        "MongoDB",
+        "OpenStreetMap",
+        "OSRM",
+        "Leaflet",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      title: "JanMitra AI",
+      category: "College",
+      summary:
+        "AI-powered civic problem-solving platform (SIH Internal Hackathon, PS ID: 1516) for centralized grievance reporting and AI-assisted categorization of road damage, water supply, sanitation, and streetlight issues.",
+      tags: ["Artificial Intelligence", "CivicTech", "Smart Governance", "SIH", "PS 1516"]
+    },
     {
       title: "Personal Portfolio",
       category: "Web",
       year: "2027",
       summary:
-        "My responsive personal portfolio showcasing my background, skills, coding profiles, certificates, and contact links. Built with light/dark mode, scroll-reveal animations, and a magnetic section ruler.",
+        "A responsive personal portfolio featuring a sky-to-moon theme toggle, magnetic ruler navigation, scroll-reveal animations, coding profile stats, and certificates.",
       tags: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
       liveUrl: "https://agrawalnishu131-boop.github.io/Portfolio/",
       repoUrl: "https://github.com/agrawalnishu131-boop/Portfolio"
