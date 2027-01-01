@@ -205,6 +205,16 @@ window.PORTFOLIO_DATA = {
   ],
   projects: [
     {
+      title: "Pomodoro Timer & Study Hub",
+      category: "Web",
+      year: "2027",
+      summary:
+        "Offline-first Pomodoro timer and study workspace PWA built with vanilla HTML, CSS, and JavaScript featuring focus presets, live tracking, study streaks, heatmaps, subject syllabi, exam countdowns, and spaced repetition.",
+      tags: ["HTML", "CSS", "JavaScript", "PWA", "Service Worker", "LocalStorage"],
+      liveUrl: "https://agrawalnishu131-boop.github.io/pomodoro-timer/",
+      repoUrl: "https://github.com/agrawalnishu131-boop/pomodoro-timer"
+    },
+    {
       title: "Emergency Response & Routing System",
       category: "Web",
       summary:
