@@ -123,9 +123,9 @@ window.PORTFOLIO_DATA = {
       progressLabel: "Contributions (last year)",
       progressValue: "1",
       progressPercent: 10,
-      progressHint: "0 public repositories yet",
+      progressHint: "1 public repository",
       stats: [
-        { label: "Public Repos", value: "0" },
+        { label: "Public Repos", value: "1" },
         { label: "Stars", value: "2" },
         { label: "Followers", value: "0" },
         { label: "Following", value: "1" }
@@ -143,5 +143,16 @@ window.PORTFOLIO_DATA = {
     }
   ],
   skills: ["Java", "Python", "C++", "C", "HTML", "CSS", "JavaScript", "Node.js"],
-  projects: []
+  projects: [
+    {
+      title: "Personal Portfolio",
+      category: "Web",
+      year: "2027",
+      summary:
+        "My responsive personal portfolio showcasing my background, skills, coding profiles, certificates, and contact links. Built with light/dark mode, scroll-reveal animations, and a magnetic section ruler.",
+      tags: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+      liveUrl: "https://agrawalnishu131-boop.github.io/Portfolio/",
+      repoUrl: "https://github.com/agrawalnishu131-boop/Portfolio"
+    }
+  ]
 };
